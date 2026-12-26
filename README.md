@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/banner.svg" alt="Depechehu — рыцарь в короне с тремя котятами на фоне синего неба" width="100%">
+  <img src="assets/banner.png" alt="Depechehu — цветущие ветви на фоне чёрного ночного неба" width="100%">
 </div>
 
 <div align="center">
