@@ -6,6 +6,7 @@
 
 [![CI ru-validators](https://github.com/Depechehu/ru-validators/actions/workflows/ci.yml/badge.svg)](https://github.com/Depechehu/ru-validators/actions/workflows/ci.yml)
 [![CI karmanny-nabor](https://github.com/Depechehu/karmanny-nabor/actions/workflows/ci.yml/badge.svg)](https://github.com/Depechehu/karmanny-nabor/actions/workflows/ci.yml)
+[![CI sravnenie-tekstov](https://github.com/Depechehu/sravnenie-tekstov/actions/workflows/ci.yml/badge.svg)](https://github.com/Depechehu/sravnenie-tekstov/actions/workflows/ci.yml)
 
 </div>
 
@@ -20,6 +21,7 @@
 | **[ru-validators](https://github.com/Depechehu/ru-validators)** | Проверка российских реквизитов по контрольным суммам: ИНН, ОГРН/ОГРНИП, СНИЛС, БИК, расчётный счёт. Веб-страница, CLI и библиотека без зависимостей | [web/index.html](https://github.com/Depechehu/ru-validators/blob/main/web/index.html) |
 | **Конструктор обращений** | Заявления, претензии и жалобы по российским законам: 9 шаблонов, встроенная проверка ИНН/ОГРН адресата, копирование, `.txt`, `.doc`, печать | [web/obrashcheniya.html](https://github.com/Depechehu/ru-validators/blob/main/web/obrashcheniya.html) |
 | **[karmanny-nabor](https://github.com/Depechehu/karmanny-nabor)** | Карманный набор на каждый день: пароли, даты, конвертер единиц, проценты и НДС, заметки | [index.html](https://github.com/Depechehu/karmanny-nabor/blob/main/index.html) |
+| **[sravnenie-tekstov](https://github.com/Depechehu/sravnenie-tekstov)** | Сравнение текстов офлайн: покажет, что изменилось между двумя версиями — построчно и по словам, unified `.diff`, печать | [index.html](https://github.com/Depechehu/sravnenie-tekstov/blob/main/index.html) |
 
 ## Принципы
 
@@ -36,7 +38,7 @@
 
 ## Для разработчиков
 
-В обоих репозиториях есть тесты (`node --test`) и CI на Node 20, 22 и 24. Логика вынесена в UMD-ядро (`<script id="core">` в HTML или отдельный модуль), поэтому её можно проверять из Node.js.
+Во всех репозиториях есть тесты (`node --test`) и CI на Node 20, 22 и 24. Логика вынесена в UMD-ядро (`<script id="core">` в HTML или отдельный модуль), поэтому её можно проверять из Node.js.
 
 ```powershell
 git clone https://github.com/Depechehu/ru-validators
