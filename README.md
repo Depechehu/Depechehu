@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/banner.svg" alt="ru-validators — офлайн-инструменты, которым не нужен сервер" width="100%">
+  <img src="https://raw.githubusercontent.com/Depechehu/ru-validators/main/assets/banner.svg" alt="ru-validators — офлайн-инструменты, которым не нужен сервер" width="100%">
 </div>
 
 <div align="center">
