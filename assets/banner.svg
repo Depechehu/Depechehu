@@ -1,301 +1,298 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="Depechehu — профиль GitHub: мраморная статуя в терновом венце среди цветущих ветвей сакуры на белом фоне">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="Depechehu — профиль GitHub: рыцарь в короне с тремя котятами на фоне синего неба">
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#fdfdfc"/>
-      <stop offset="0.62" stop-color="#f5f4f2"/>
-      <stop offset="1" stop-color="#e9e8e5"/>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0f55c4"/>
+      <stop offset="0.55" stop-color="#2a78e0"/>
+      <stop offset="1" stop-color="#7fbcf3"/>
     </linearGradient>
-    <radialGradient id="glow" cx="0.5" cy="0.42" r="0.6">
-      <stop offset="0" stop-color="#ffffff" stop-opacity="0.98"/>
-      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    <radialGradient id="sun" cx="0.3" cy="0.15" r="0.65">
+      <stop offset="0" stop-color="#a9d4ff" stop-opacity="0.5"/>
+      <stop offset="1" stop-color="#a9d4ff" stop-opacity="0"/>
     </radialGradient>
-    <linearGradient id="spike" x1="0" y1="1" x2="0" y2="0">
-      <stop offset="0" stop-color="#e9eaeb"/>
-      <stop offset="0.55" stop-color="#cdd0d4"/>
-      <stop offset="1" stop-color="#aeb2b7"/>
+    <linearGradient id="steel" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#79838f"/>
+      <stop offset="0.45" stop-color="#3c444f"/>
+      <stop offset="0.8" stop-color="#1d2127"/>
+      <stop offset="1" stop-color="#12151a"/>
     </linearGradient>
-    <linearGradient id="spikeB" x1="0" y1="1" x2="0" y2="0">
-      <stop offset="0" stop-color="#a9adb2"/>
-      <stop offset="1" stop-color="#7d8187"/>
-    </linearGradient>
-    <linearGradient id="marble" x1="0" y1="0" x2="1" y2="0.25">
-      <stop offset="0" stop-color="#f8f8f6"/>
-      <stop offset="0.55" stop-color="#dcdde0"/>
-      <stop offset="1" stop-color="#a9acb1"/>
-    </linearGradient>
-    <radialGradient id="cheek" cx="0.35" cy="0.3" r="0.8">
-      <stop offset="0" stop-color="#ffffff" stop-opacity="0.72"/>
-      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
-    </radialGradient>
-    <linearGradient id="hair" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#4a4e55"/>
-      <stop offset="0.45" stop-color="#272a2f"/>
-      <stop offset="1" stop-color="#121418"/>
-    </linearGradient>
-    <linearGradient id="hair2" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#3c4046"/>
-      <stop offset="0.5" stop-color="#1c1f23"/>
-      <stop offset="1" stop-color="#0d0f12"/>
-    </linearGradient>
-    <linearGradient id="veil" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#f7f7f5"/>
-      <stop offset="1" stop-color="#cfd1d4"/>
+    <linearGradient id="steel2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#56606d"/>
+      <stop offset="0.5" stop-color="#2a3038"/>
+      <stop offset="1" stop-color="#12151a"/>
     </linearGradient>
     <linearGradient id="cloth" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#f3f3f1"/>
-      <stop offset="0.55" stop-color="#d7d9db"/>
-      <stop offset="1" stop-color="#aeb1b6"/>
+      <stop offset="0" stop-color="#fbf8f0"/>
+      <stop offset="0.6" stop-color="#e8e3d4"/>
+      <stop offset="1" stop-color="#c9c2b0"/>
     </linearGradient>
-    <radialGradient id="petal" cx="0.5" cy="0.35" r="0.75">
-      <stop offset="0" stop-color="#ffffff"/>
-      <stop offset="0.7" stop-color="#f1f1ef"/>
-      <stop offset="1" stop-color="#d2d5d8"/>
+    <linearGradient id="cloak" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1b2029"/>
+      <stop offset="1" stop-color="#0c0f14"/>
+    </linearGradient>
+    <linearGradient id="leather" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#4e3d2c"/>
+      <stop offset="1" stop-color="#2a2018"/>
+    </linearGradient>
+    <radialGradient id="furGrey" cx="0.4" cy="0.3" r="0.8">
+      <stop offset="0" stop-color="#a7adb6"/>
+      <stop offset="1" stop-color="#767c85"/>
     </radialGradient>
-
-    <path id="pet" d="M0 -2 C-8 -8 -14 -18 -8 -25 L0 -20 L8 -25 C14 -18 8 -8 0 -2 Z"/>
-    <g id="bloom">
-      <g fill="url(#petal)" stroke="#a8acb1" stroke-width="0.75" stroke-linejoin="round">
-        <use href="#pet" xlink:href="#pet"/>
-        <use href="#pet" xlink:href="#pet" transform="rotate(72)"/>
-        <use href="#pet" xlink:href="#pet" transform="rotate(144)"/>
-        <use href="#pet" xlink:href="#pet" transform="rotate(216)"/>
-        <use href="#pet" xlink:href="#pet" transform="rotate(288)"/>
-      </g>
-      <g stroke="#878b90" stroke-width="0.65" stroke-linecap="round">
-        <line x1="0" y1="-2.5" x2="0" y2="-10"/>
-        <line x1="0" y1="-2.5" x2="0" y2="-10" transform="rotate(45)"/>
-        <line x1="0" y1="-2.5" x2="0" y2="-10" transform="rotate(90)"/>
-        <line x1="0" y1="-2.5" x2="0" y2="-10" transform="rotate(135)"/>
-        <line x1="0" y1="-2.5" x2="0" y2="-10" transform="rotate(180)"/>
-        <line x1="0" y1="-2.5" x2="0" y2="-10" transform="rotate(225)"/>
-        <line x1="0" y1="-2.5" x2="0" y2="-10" transform="rotate(270)"/>
-        <line x1="0" y1="-2.5" x2="0" y2="-10" transform="rotate(315)"/>
-      </g>
-      <circle r="2.2" fill="#7c8085"/>
-      <circle cx="-0.7" cy="-0.7" r="0.8" fill="#dfe1e4"/>
-    </g>
-    <g id="bud">
-      <path d="M0 0 C-4.4 -6 -3.2 -13.5 0 -15.5 C3.2 -13.5 4.4 -6 0 0 Z" fill="url(#petal)" stroke="#a8acb1" stroke-width="0.75"/>
-      <path d="M-3.4 -1.2 L0 4.4 L3.4 -1.2 Z" fill="#8a8e93"/>
-    </g>
-    <path id="lostPetal" d="M0 -2 C-6 -6 -9 -14 -4 -19 L0 -15 L4 -19 C9 -14 6 -6 0 -2 Z" fill="url(#petal)" stroke="#b1b5b9" stroke-width="0.6"/>
-
+    <radialGradient id="furCream" cx="0.4" cy="0.3" r="0.8">
+      <stop offset="0" stop-color="#fffdf6"/>
+      <stop offset="1" stop-color="#e6dfcf"/>
+    </radialGradient>
+    <radialGradient id="furGinger" cx="0.4" cy="0.3" r="0.8">
+      <stop offset="0" stop-color="#f2a55a"/>
+      <stop offset="1" stop-color="#d07c2e"/>
+    </radialGradient>
+    <pattern id="mail" width="8" height="8" patternUnits="userSpaceOnUse">
+      <rect width="8" height="8" fill="#242931"/>
+      <circle cx="2" cy="2" r="2.1" fill="none" stroke="#63707f" stroke-width="1"/>
+      <circle cx="6" cy="6" r="2.1" fill="none" stroke="#63707f" stroke-width="1"/>
+    </pattern>
+    <clipPath id="frame"><rect width="1200" height="320" rx="24"/></clipPath>
     <style>
-      .petal { animation: drift 9s ease-in-out infinite; }
-      .p2 { animation-delay: -2.2s; }
-      .p3 { animation-delay: -4.1s; }
-      .p4 { animation-delay: -6.3s; }
-      .p5 { animation-delay: -7.7s; }
-      .p6 { animation-delay: -1.4s; }
-      .p7 { animation-delay: -3.4s; }
-      @keyframes drift {
-        0%, 100% { transform: translate(0, 0) rotate(0deg); }
-        30% { transform: translate(6px, 5px) rotate(12deg); }
-        60% { transform: translate(-4px, 12px) rotate(-9deg); }
-        80% { transform: translate(3px, 16px) rotate(6deg); }
-      }
-      .b1 { animation: sway 8s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
-      .b2 { animation: sway 8s ease-in-out -2.6s infinite; transform-box: fill-box; transform-origin: center; }
-      .b3 { animation: sway 8s ease-in-out -5.2s infinite; transform-box: fill-box; transform-origin: center; }
-      @keyframes sway {
-        0%, 100% { transform: rotate(-2deg); }
-        50% { transform: rotate(2deg); }
-      }
-      @media (prefers-reduced-motion: reduce) {
-        .petal, .b1, .b2, .b3 { animation: none; }
-      }
+      .cloud1 { animation: drift1 16s ease-in-out infinite alternate; }
+      .cloud2 { animation: drift2 21s ease-in-out infinite alternate; }
+      .glint { animation: glint 5.5s ease-in-out infinite; }
+      @keyframes drift1 { from { transform: translateX(0); } to { transform: translateX(26px); } }
+      @keyframes drift2 { from { transform: translateX(0); } to { transform: translateX(-22px); } }
+      @keyframes glint { 0%, 100% { opacity: 0.25; } 50% { opacity: 0.85; } }
+      @media (prefers-reduced-motion: reduce) { .cloud1, .cloud2, .glint { animation: none; } }
     </style>
   </defs>
 
-  <!-- фон -->
-  <rect width="1200" height="320" rx="24" fill="url(#bg)"/>
-  <ellipse cx="880" cy="196" rx="250" ry="188" fill="url(#glow)"/>
-  <rect x="0.5" y="0.5" width="1199" height="319" rx="23.5" fill="none" stroke="#deddd9"/>
+  <g clip-path="url(#frame)">
+    <!-- небо -->
+    <rect width="1200" height="320" fill="url(#sky)"/>
+    <rect width="1200" height="320" fill="url(#sun)"/>
+    <g class="cloud1" fill="#ffffff" opacity="0.16">
+      <ellipse cx="150" cy="300" rx="130" ry="26"/>
+      <ellipse cx="260" cy="312" rx="110" ry="20"/>
+    </g>
+    <g class="cloud2" fill="#ffffff" opacity="0.12">
+      <ellipse cx="1080" cy="304" rx="150" ry="24"/>
+      <ellipse cx="950" cy="314" rx="110" ry="18"/>
+    </g>
 
-  <!-- левая ветвь сакуры -->
-  <g fill="none" stroke="#3d4045" stroke-linecap="round">
-    <path d="M-8 66 C60 52 130 56 196 44 C250 34 300 28 350 40 C390 50 420 62 452 54" stroke-width="5.6"/>
-    <path d="M62 56 C80 34 110 18 150 10" stroke-width="2.6"/>
-    <path d="M196 44 C220 66 258 82 300 88" stroke-width="2.4"/>
-    <path d="M320 36 C310 24 298 14 282 8" stroke-width="2"/>
-    <path d="M350 40 C380 20 412 16 438 20" stroke-width="2.2"/>
-    <path d="M150 52 C166 68 184 78 204 82" stroke-width="1.8"/>
+    <!-- подпись слева -->
+    <text x="72" y="140" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="11" font-weight="600" letter-spacing="3.2" fill="#d7e7ff" opacity="0.9">GITHUB · ПРОФИЛЬ</text>
+    <text x="70" y="204" font-family="Georgia, 'Times New Roman', serif" font-size="64" fill="#0b3d94" opacity="0.5">Depechehu</text>
+    <text x="70" y="201" font-family="Georgia, 'Times New Roman', serif" font-size="64" fill="#ffffff">Depechehu</text>
+    <line x1="72" y1="222" x2="430" y2="222" stroke="#ffffff" stroke-opacity="0.5" stroke-width="1"/>
+    <text x="72" y="248" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="14.5" fill="#e4f0ff">офлайн-инструменты · без сервера · без слежки</text>
+    <text x="72" y="272" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="12.5" fill="#bcd9ff" opacity="0.9">тихо. я делаю инструменты.</text>
+
+    <!-- рыцарь -->
+    <!-- плащ -->
+    <path d="M 742 200 C 716 232 696 278 688 320 L 1034 320 C 1018 262 992 222 964 198 Z" fill="url(#cloak)"/>
+    <path d="M 726 232 C 712 260 702 292 698 320 L 742 320 C 744 286 754 250 772 222 Z" fill="#080a0e" opacity="0.55"/>
+    <path d="M 968 214 C 986 244 1000 282 1008 320 L 960 320 C 956 280 948 244 936 214 Z" fill="#080a0e" opacity="0.55"/>
+
+    <!-- белая туника -->
+    <path d="M 800 198 C 778 202 758 212 744 228 L 764 320 L 956 320 L 976 228 C 962 212 942 202 920 198 Z" fill="url(#cloth)"/>
+    <g fill="none" stroke="#c4bca8" stroke-width="2" opacity="0.7" stroke-linecap="round">
+      <path d="M 790 228 C 784 256 778 288 776 318"/>
+      <path d="M 826 226 C 822 256 820 288 820 318"/>
+      <path d="M 868 228 C 872 256 876 288 878 318"/>
+      <path d="M 900 226 C 908 256 916 288 922 318"/>
+      <path d="M 812 240 C 808 264 806 290 806 318"/>
+      <path d="M 856 240 C 860 264 862 290 862 318"/>
+    </g>
+    <g fill="none" stroke="#ffffff" stroke-width="1.6" opacity="0.6" stroke-linecap="round">
+      <path d="M 798 234 C 794 260 790 290 790 316"/>
+      <path d="M 836 232 C 834 260 834 290 834 316"/>
+      <path d="M 890 232 C 896 260 902 290 906 316"/>
+    </g>
+
+    <!-- ремень и сумка -->
+    <path d="M 756 286 C 842 302 910 292 970 268 L 972 286 C 910 310 842 318 758 304 Z" fill="url(#leather)" stroke="#1c140e" stroke-width="1.5"/>
+    <path d="M 874 284 L 900 280 L 902 296 L 876 300 Z" fill="#8e7a52" stroke="#3b3020" stroke-width="1.5"/>
+    <rect x="883" y="288" width="10" height="6" rx="2" fill="#3b3020"/>
+    <path d="M 772 302 C 772 318 778 326 786 326 L 812 326 C 820 326 824 318 822 304 Z" fill="#3d2f22" stroke="#1c140e" stroke-width="1.5"/>
+    <path d="M 780 306 C 794 312 808 312 818 306" fill="none" stroke="#5c4934" stroke-width="2"/>
+    <circle cx="797" cy="300" r="3.5" fill="#8e7a52"/>
+
+    <!-- кольчуга-бармица -->
+    <path d="M 792 156 C 796 186 812 208 860 214 C 908 208 924 186 928 156 Z" fill="url(#mail)" stroke="#10141a" stroke-width="1.6"/>
+
+    <!-- шлем и корона -->
+    <path d="M 800 168 C 794 120 812 78 860 66 C 908 78 926 120 920 168 Z" fill="url(#steel)" stroke="#0a0c10" stroke-width="2.2"/>
+    <path d="M 820 132 C 817 104 828 84 848 74" fill="none" stroke="#aeb9c6" stroke-width="3" stroke-linecap="round" opacity="0.55"/>
+    <path d="M 902 132 C 905 104 894 84 874 74" fill="none" stroke="#070a0e" stroke-width="4" stroke-linecap="round" opacity="0.45"/>
+
+    <!-- зубцы короны -->
+    <g fill="url(#steel)" stroke="#0a0c10" stroke-width="1.6" stroke-linejoin="round">
+      <path d="M 806 74 L 811 38 L 821 70 Z"/>
+      <path d="M 828 66 L 836 24 L 844 66 Z"/>
+      <path d="M 851 62 L 860 14 L 869 62 Z"/>
+      <path d="M 876 66 L 884 24 L 892 66 Z"/>
+      <path d="M 899 70 L 909 38 L 914 74 Z"/>
+    </g>
+    <g fill="#8f9aa9" stroke="#0a0c10" stroke-width="1.4">
+      <circle cx="811" cy="35" r="3.6"/>
+      <circle cx="836" cy="21" r="4.2"/>
+      <circle cx="860" cy="11" r="4.6"/>
+      <circle cx="884" cy="21" r="4.2"/>
+      <circle cx="909" cy="35" r="3.6"/>
+    </g>
+    <path d="M 804 76 C 822 58 898 58 916 76 L 912 86 C 896 70 824 70 808 86 Z" fill="#3d4550" stroke="#0a0c10" stroke-width="1.6"/>
+
+    <!-- лицевая пластина -->
+    <path d="M 810 92 C 840 82 880 82 910 92 L 913 138 C 908 160 888 172 860 174 C 832 172 812 160 807 138 Z" fill="#2e343d" stroke="#0a0c10" stroke-width="2.2"/>
+    <path d="M 818 106 C 844 99 876 99 902 106 L 899 118 C 874 111 846 111 821 118 Z" fill="#05070a"/>
+    <path d="M 821 103 C 846 96 874 96 899 103" fill="none" stroke="#8fa0b3" stroke-width="1.6" opacity="0.6"/>
+    <path d="M 860 88 L 860 174" stroke="#5f6977" stroke-width="3" opacity="0.6"/>
+    <path d="M 863 90 L 863 172" stroke="#0a0c10" stroke-width="1.6" opacity="0.7"/>
+    <!-- крестовидные продухи -->
+    <g fill="#05070a">
+      <rect x="829" y="128" width="6" height="20" rx="2"/>
+      <rect x="822" y="135" width="20" height="6" rx="2"/>
+      <rect x="879" y="128" width="6" height="20" rx="2"/>
+      <rect x="872" y="135" width="20" height="6" rx="2"/>
+    </g>
+    <g fill="#8b96a4">
+      <circle cx="816" cy="96" r="1.6" opacity="0.7"/>
+      <circle cx="904" cy="96" r="1.6" opacity="0.7"/>
+      <circle cx="815" cy="144" r="1.6" opacity="0.7"/>
+      <circle cx="905" cy="144" r="1.6" opacity="0.7"/>
+    </g>
+
+    <!-- коты -->
+    <!-- тела -->
+    <ellipse cx="822" cy="248" rx="26" ry="22" fill="#7e848d"/>
+    <ellipse cx="862" cy="242" rx="27" ry="22" fill="#e9e3d4"/>
+    <ellipse cx="904" cy="248" rx="26" ry="22" fill="#de8b3d"/>
+
+    <!-- серый полосатый кот -->
+    <g>
+      <path d="M 802 212 L 796 188 L 820 200 Z" fill="#7f858d" stroke="#4c5259" stroke-width="1.4"/>
+      <path d="M 846 212 L 852 188 L 830 200 Z" fill="#7f858d" stroke="#4c5259" stroke-width="1.4"/>
+      <path d="M 806 208 L 803 195 L 816 202 Z" fill="#c9a5a5"/>
+      <path d="M 842 208 L 845 195 L 833 202 Z" fill="#c9a5a5"/>
+      <ellipse cx="825" cy="220" rx="26" ry="22" fill="url(#furGrey)"/>
+      <path d="M 816 200 l 1.5 9 M 825 198 l 0 10 M 834 200 l -1.5 9" fill="none" stroke="#565c65" stroke-width="3" stroke-linecap="round"/>
+      <path d="M 802 217 l 7 1 M 801 223 l 7 -1 M 848 217 l -7 1 M 849 223 l -7 -1" fill="none" stroke="#565c65" stroke-width="2.4" stroke-linecap="round" opacity="0.8"/>
+      <ellipse cx="825" cy="231" rx="12" ry="9" fill="#d6d9dd"/>
+      <path d="M 822 225 L 828 225 L 825 229 Z" fill="#c9878d"/>
+      <path d="M 825 229 q -4 4 -8 1 M 825 229 q 4 4 8 1" fill="none" stroke="#42464d" stroke-width="1.3" stroke-linecap="round"/>
+      <path d="M 812 218 q 4 -4 8 0 M 830 218 q 4 -4 8 0" fill="none" stroke="#262a2f" stroke-width="2" stroke-linecap="round"/>
+      <g fill="none" stroke="#eef1f4" stroke-width="1.1" stroke-linecap="round" opacity="0.85">
+        <path d="M 812 228 L 798 225 M 812 233 L 798 236"/>
+        <path d="M 838 228 L 852 225 M 838 233 L 852 236"/>
+      </g>
+    </g>
+
+    <!-- бело-кремовый кот -->
+    <g>
+      <path d="M 840 200 L 833 174 L 857 187 Z" fill="#f0ebde" stroke="#b7b0a0" stroke-width="1.4"/>
+      <path d="M 884 200 L 891 174 L 867 187 Z" fill="#f0ebde" stroke="#b7b0a0" stroke-width="1.4"/>
+      <path d="M 844 195 L 840 181 L 853 188 Z" fill="#e0b3b2"/>
+      <path d="M 880 195 L 884 181 L 871 188 Z" fill="#e0b3b2"/>
+      <path d="M 874 178 C 882 180 888 186 890 196 L 878 196 Z" fill="#bcc2ca" opacity="0.75"/>
+      <ellipse cx="862" cy="207" rx="26" ry="22" fill="url(#furCream)"/>
+      <path d="M 848 204 q 4 -4 8 0 M 868 204 q 4 -4 8 0" fill="none" stroke="#3a332a" stroke-width="2" stroke-linecap="round"/>
+      <ellipse cx="862" cy="218" rx="12" ry="9" fill="#fffdf8"/>
+      <path d="M 859 212 L 865 212 L 862 216 Z" fill="#d99aa0"/>
+      <path d="M 862 216 q -4 4 -8 1 M 862 216 q 4 4 8 1" fill="none" stroke="#6b5e50" stroke-width="1.3" stroke-linecap="round"/>
+      <g fill="none" stroke="#b9b2a2" stroke-width="1.1" stroke-linecap="round" opacity="0.9">
+        <path d="M 849 216 L 835 213 M 849 221 L 835 224"/>
+        <path d="M 875 216 L 889 213 M 875 221 L 889 224"/>
+      </g>
+    </g>
+
+    <!-- рыжий кот -->
+    <g>
+      <path d="M 880 214 L 873 189 L 897 201 Z" fill="#e08e3f" stroke="#9e5c20" stroke-width="1.4"/>
+      <path d="M 924 214 L 931 189 L 907 201 Z" fill="#e08e3f" stroke="#9e5c20" stroke-width="1.4"/>
+      <path d="M 884 209 L 880 196 L 893 203 Z" fill="#f2c7b4"/>
+      <path d="M 920 209 L 924 196 L 911 203 Z" fill="#f2c7b4"/>
+      <ellipse cx="902" cy="221" rx="26" ry="22" fill="url(#furGinger)"/>
+      <path d="M 902 202 C 895 208 893 218 897 228 C 902 234 911 232 913 224 C 913 214 908 206 902 202 Z" fill="#fbf6ea"/>
+      <path d="M 882 209 l 7 5 M 880 218 l 8 2 M 922 209 l -7 5 M 924 218 l -8 2" fill="none" stroke="#b36a26" stroke-width="2.6" stroke-linecap="round" opacity="0.85"/>
+      <path d="M 888 219 q 4 -4 8 0 M 908 219 q 4 -4 8 0" fill="none" stroke="#3a2d1e" stroke-width="2" stroke-linecap="round"/>
+      <ellipse cx="902" cy="232" rx="12" ry="9" fill="#fbf6ea"/>
+      <path d="M 899 226 L 905 226 L 902 230 Z" fill="#d98b8f"/>
+      <path d="M 902 230 q -4 4 -8 1 M 902 230 q 4 4 8 1" fill="none" stroke="#7a5a3a" stroke-width="1.3" stroke-linecap="round"/>
+      <g fill="none" stroke="#fff6e6" stroke-width="1.1" stroke-linecap="round" opacity="0.9">
+        <path d="M 890 227 L 876 224 M 890 232 L 876 235"/>
+        <path d="M 914 227 L 928 224 M 914 232 L 928 235"/>
+      </g>
+    </g>
+
+    <!-- хвост и лапки поверх руки -->
+    <path d="M 922 250 C 940 266 934 292 904 300 C 892 303 884 294 890 285 C 898 281 904 272 900 260 Z" fill="url(#furGinger)" stroke="#9e5c20" stroke-width="1.4"/>
+    <path d="M 895 282 C 888 287 886 294 892 298" fill="none" stroke="#fbf6ea" stroke-width="5" stroke-linecap="round"/>
+    <g fill="#9ba1a9" stroke="#4c5259" stroke-width="1.2">
+      <path d="M 808 264 q 0 -10 8 -10 q 8 0 8 10 q -8 6 -16 0 Z"/>
+    </g>
+    <g fill="#f6f1e4" stroke="#b7b0a0" stroke-width="1.2">
+      <path d="M 848 266 q 0 -10 8 -10 q 8 0 8 10 q -8 6 -16 0 Z"/>
+    </g>
+    <g fill="#fbf6ea" stroke="#9e5c20" stroke-width="1.2">
+      <path d="M 886 270 q 0 -10 8 -10 q 8 0 8 10 q -8 6 -16 0 Z"/>
+    </g>
+
+    <!-- правая рука, бережно держащая котов -->
+    <path d="M 950 214 C 984 230 1002 262 994 298 C 990 312 978 320 962 320 L 922 320 C 940 300 950 268 940 230 Z" fill="url(#steel2)" stroke="#0a0c10" stroke-width="2"/>
+    <path d="M 800 254 L 948 248 C 960 248 968 258 966 272 C 964 288 952 294 938 294 L 800 290 C 780 288 770 270 776 258 C 782 252 792 254 800 254 Z" fill="url(#steel)" stroke="#0a0c10" stroke-width="2"/>
+    <g fill="none" stroke="#8d98a8" stroke-width="2" stroke-linecap="round" opacity="0.55">
+      <path d="M 858 264 C 874 256 892 256 908 264"/>
+      <path d="M 866 280 C 886 272 910 274 930 284"/>
+    </g>
+    <g fill="url(#steel2)" stroke="#0a0c10" stroke-width="1.6">
+      <rect x="798" y="242" width="46" height="15" rx="7.5" transform="rotate(-14 821 249)"/>
+      <rect x="792" y="258" width="56" height="15" rx="7.5" transform="rotate(-6 820 265)"/>
+      <rect x="794" y="274" width="54" height="14" rx="7" transform="rotate(-1 821 281)"/>
+      <rect x="806" y="287" width="44" height="12" rx="6" transform="rotate(4 828 293)"/>
+    </g>
+    <g fill="none" stroke="#aeb9c7" stroke-width="1.6" stroke-linecap="round" opacity="0.5">
+      <path d="M 806 246 q 8 -4 16 -2"/>
+      <path d="M 800 263 q 10 -4 20 -2"/>
+      <path d="M 802 279 q 8 -3 16 -2"/>
+    </g>
+
+    <!-- левая рука: жест «тише» -->
+    <path d="M 790 124 L 828 142 C 812 178 786 220 760 252 C 742 272 706 274 692 254 C 680 236 690 212 716 202 Z" fill="url(#steel)" stroke="#0a0c10" stroke-width="2"/>
+    <g fill="none" stroke="#93a0b0" stroke-width="2" stroke-linecap="round" opacity="0.55">
+      <path d="M 786 140 C 776 158 762 180 748 202"/>
+      <path d="M 800 148 C 790 166 776 190 762 212"/>
+    </g>
+    <g fill="none" stroke="#0a0c10" stroke-width="1.4" opacity="0.55">
+      <path d="M 770 148 L 792 162"/>
+      <path d="M 744 196 L 768 212"/>
+    </g>
+    <!-- перчатка -->
+    <g transform="rotate(22 814 114)">
+      <rect x="794" y="100" width="44" height="40" rx="13" fill="url(#steel2)" stroke="#0a0c10" stroke-width="2"/>
+      <rect x="806" y="86" width="12" height="32" rx="6" fill="url(#steel)" stroke="#0a0c10" stroke-width="1.5"/>
+      <rect x="819" y="90" width="12" height="28" rx="6" fill="url(#steel)" stroke="#0a0c10" stroke-width="1.5"/>
+      <rect x="831" y="96" width="11" height="26" rx="5.5" fill="url(#steel)" stroke="#0a0c10" stroke-width="1.5"/>
+      <rect x="792" y="96" width="13" height="30" rx="6.5" fill="url(#steel)" stroke="#0a0c10" stroke-width="1.5"/>
+    </g>
+    <!-- поднятый указательный палец -->
+    <rect x="800" y="66" width="12" height="46" rx="6" fill="url(#steel)" stroke="#0a0c10" stroke-width="1.7" transform="rotate(18 806 89)"/>
+    <path d="M 809 74 L 815 86" fill="none" stroke="#b6c2d0" stroke-width="2" stroke-linecap="round" opacity="0.6"/>
+
+    <!-- наплечники -->
+    <path d="M 716 246 C 712 214 734 194 772 192 C 788 202 794 222 792 240 C 766 254 738 256 716 246 Z" fill="url(#steel)" stroke="#0a0c10" stroke-width="2"/>
+    <path d="M 724 250 C 752 260 778 256 796 242 L 794 258 C 772 272 742 274 720 262 Z" fill="#2a3038" stroke="#0a0c10" stroke-width="1.5"/>
+    <g fill="none" stroke="#96a2b1" stroke-width="2" stroke-linecap="round" opacity="0.5">
+      <path d="M 730 234 C 742 218 760 212 776 214"/>
+      <path d="M 740 244 C 756 236 774 236 786 242"/>
+    </g>
+
+    <path d="M 1004 246 C 1008 214 986 194 948 192 C 932 202 926 222 928 240 C 954 254 982 256 1004 246 Z" fill="url(#steel)" stroke="#0a0c10" stroke-width="2"/>
+    <path d="M 996 250 C 968 260 942 256 924 242 L 926 258 C 948 272 978 274 1000 262 Z" fill="#2a3038" stroke="#0a0c10" stroke-width="1.5"/>
+    <g fill="none" stroke="#96a2b1" stroke-width="2" stroke-linecap="round" opacity="0.5">
+      <path d="M 990 234 C 978 218 960 212 944 214"/>
+      <path d="M 980 244 C 964 236 946 236 934 242"/>
+    </g>
+
+    <!-- блик -->
+    <path class="glint" d="M 826 92 C 848 86 874 86 896 92" fill="none" stroke="#dcecff" stroke-width="2" stroke-linecap="round"/>
+
+    <!-- рамка -->
+    <rect x="0.5" y="0.5" width="1199" height="319" rx="23.5" fill="none" stroke="#ffffff" stroke-opacity="0.35"/>
   </g>
-  <g class="b1"><use href="#bloom" xlink:href="#bloom" transform="translate(30 54) rotate(12) scale(1)"/></g>
-  <g class="b2"><use href="#bloom" xlink:href="#bloom" transform="translate(140 24) rotate(8) scale(0.95)"/></g>
-  <g class="b3"><use href="#bloom" xlink:href="#bloom" transform="translate(236 38) rotate(22) scale(1.02)"/></g>
-  <g class="b1"><use href="#bloom" xlink:href="#bloom" transform="translate(360 58) rotate(18) scale(0.98)"/></g>
-  <use href="#bloom" xlink:href="#bloom" transform="translate(88 44) rotate(-18) scale(0.85)"/>
-  <use href="#bloom" xlink:href="#bloom" transform="translate(186 62) rotate(-10) scale(0.7)"/>
-  <use href="#bloom" xlink:href="#bloom" transform="translate(286 72) rotate(-8) scale(0.8)"/>
-  <use href="#bloom" xlink:href="#bloom" transform="translate(308 30) rotate(16) scale(0.74)"/>
-  <use href="#bloom" xlink:href="#bloom" transform="translate(412 34) rotate(-14) scale(0.82)"/>
-  <use href="#bloom" xlink:href="#bloom" transform="translate(444 62) rotate(26) scale(0.6)"/>
-  <use href="#bloom" xlink:href="#bloom" transform="translate(124 84) rotate(-25) scale(0.6)"/>
-  <use href="#bloom" xlink:href="#bloom" transform="translate(70 90) rotate(15) scale(0.55)"/>
-  <use href="#bloom" xlink:href="#bloom" transform="translate(262 14) rotate(30) scale(0.56)"/>
-  <use href="#bud" xlink:href="#bud" transform="translate(106 18) rotate(20) scale(0.85)"/>
-  <use href="#bud" xlink:href="#bud" transform="translate(214 76) rotate(-15) scale(0.7)"/>
-  <use href="#bud" xlink:href="#bud" transform="translate(340 22) rotate(30) scale(0.75)"/>
-  <use href="#bud" xlink:href="#bud" transform="translate(22 32) rotate(10) scale(0.7)"/>
-  <use href="#bud" xlink:href="#bud" transform="translate(432 44) rotate(-20) scale(0.62)"/>
-
-  <!-- правая верхняя ветвь -->
-  <g fill="none" stroke="#404348" stroke-linecap="round">
-    <path d="M1212 52 C1178 50 1146 56 1118 70 C1098 80 1084 88 1070 92" stroke-width="3.4"/>
-    <path d="M1146 58 C1146 40 1148 22 1140 8" stroke-width="2"/>
-    <path d="M1104 76 C1122 88 1140 94 1160 96" stroke-width="2"/>
-  </g>
-  <g class="b2"><use href="#bloom" xlink:href="#bloom" transform="translate(1136 52) rotate(18) scale(0.9)"/></g>
-  <use href="#bloom" xlink:href="#bloom" transform="translate(1168 42) rotate(-12) scale(0.75)"/>
-  <use href="#bloom" xlink:href="#bloom" transform="translate(1108 64) rotate(-20) scale(0.7)"/>
-  <use href="#bloom" xlink:href="#bloom" transform="translate(1150 14) rotate(24) scale(0.6)"/>
-  <use href="#bloom" xlink:href="#bloom" transform="translate(1092 88) rotate(16) scale(0.72)"/>
-  <use href="#bloom" xlink:href="#bloom" transform="translate(1166 96) rotate(-28) scale(0.5)"/>
-  <use href="#bud" xlink:href="#bud" transform="translate(1064 96) rotate(15) scale(0.7)"/>
-
-  <!-- правая нижняя ветвь -->
-  <g fill="none" stroke="#3d4045" stroke-linecap="round">
-    <path d="M1212 232 C1160 224 1110 204 1064 178 C1030 158 1008 138 988 128" stroke-width="5.6"/>
-    <path d="M1122 208 C1114 180 1112 152 1124 124" stroke-width="2.8"/>
-    <path d="M1076 188 C1108 196 1140 200 1172 194" stroke-width="2.2"/>
-    <path d="M1064 178 C1048 204 1032 228 1012 246" stroke-width="2.4"/>
-    <path d="M1150 218 C1172 232 1188 246 1198 262" stroke-width="2.2"/>
-  </g>
-  <g class="b3"><use href="#bloom" xlink:href="#bloom" transform="translate(1168 218) rotate(10) scale(0.95)"/></g>
-  <g class="b1"><use href="#bloom" xlink:href="#bloom" transform="translate(1086 166) rotate(15) scale(0.95)"/></g>
-  <g class="b2"><use href="#bloom" xlink:href="#bloom" transform="translate(1004 132) rotate(22) scale(0.92)"/></g>
-  <use href="#bloom" xlink:href="#bloom" transform="translate(1126 190) rotate(-20) scale(0.8)"/>
-  <use href="#bloom" xlink:href="#bloom" transform="translate(1044 150) rotate(-10) scale(0.8)"/>
-  <use href="#bloom" xlink:href="#bloom" transform="translate(1130 132) rotate(30) scale(0.78)"/>
-  <use href="#bloom" xlink:href="#bloom" transform="translate(1178 190) rotate(30) scale(0.62)"/>
-  <use href="#bloom" xlink:href="#bloom" transform="translate(1080 214) rotate(-15) scale(0.68)"/>
-  <use href="#bloom" xlink:href="#bloom" transform="translate(1034 228) rotate(-25) scale(0.66)"/>
-  <use href="#bloom" xlink:href="#bloom" transform="translate(1192 260) rotate(5) scale(0.58)"/>
-  <use href="#bloom" xlink:href="#bloom" transform="translate(1160 246) rotate(-18) scale(0.55)"/>
-  <use href="#bloom" xlink:href="#bloom" transform="translate(1026 188) rotate(16) scale(0.5)"/>
-  <use href="#bud" xlink:href="#bud" transform="translate(1120 118) rotate(15) scale(0.7)"/>
-  <use href="#bud" xlink:href="#bud" transform="translate(1080 238) rotate(-10) scale(0.7)"/>
-  <use href="#bud" xlink:href="#bud" transform="translate(992 122) rotate(20) scale(0.65)"/>
-
-  <!-- мраморная статуя -->
-  <g id="statue">
-    <!-- длинные лучи венца (позади головы) -->
-    <g transform="translate(880 126)" fill="url(#spike)" stroke="#93979c" stroke-width="0.7" stroke-linejoin="round">
-      <path d="M-3.5 -50 L0 -62 L3.5 -50 Z" transform="rotate(-102)"/>
-      <path d="M-3.5 -50 L0 -80 L3.5 -50 Z" transform="rotate(-94)"/>
-      <path d="M-3.5 -50 L0 -96 L3.5 -50 Z" transform="rotate(-86)"/>
-      <path d="M-3.5 -50 L0 -84 L3.5 -50 Z" transform="rotate(-78)"/>
-      <path d="M-3.5 -50 L0 -106 L3.5 -50 Z" transform="rotate(-70)"/>
-      <path d="M-3.5 -50 L0 -90 L3.5 -50 Z" transform="rotate(-62)"/>
-      <path d="M-3.5 -50 L0 -110 L3.5 -50 Z" transform="rotate(-54)"/>
-      <path d="M-3.5 -50 L0 -96 L3.5 -50 Z" transform="rotate(-46)"/>
-      <path d="M-3.5 -50 L0 -112 L3.5 -50 Z" transform="rotate(-38)"/>
-      <path d="M-3.5 -50 L0 -102 L3.5 -50 Z" transform="rotate(-30)"/>
-      <path d="M-3.5 -50 L0 -114 L3.5 -50 Z" transform="rotate(-22)"/>
-      <path d="M-3.5 -50 L0 -106 L3.5 -50 Z" transform="rotate(-14)"/>
-      <path d="M-3.5 -50 L0 -112 L3.5 -50 Z" transform="rotate(-6)"/>
-      <path d="M-3.5 -50 L0 -116 L3.5 -50 Z" transform="rotate(2)"/>
-      <path d="M-3.5 -50 L0 -112 L3.5 -50 Z" transform="rotate(10)"/>
-      <path d="M-3.5 -50 L0 -110 L3.5 -50 Z" transform="rotate(18)"/>
-      <path d="M-3.5 -50 L0 -104 L3.5 -50 Z" transform="rotate(26)"/>
-      <path d="M-3.5 -50 L0 -112 L3.5 -50 Z" transform="rotate(34)"/>
-      <path d="M-3.5 -50 L0 -98 L3.5 -50 Z" transform="rotate(42)"/>
-      <path d="M-3.5 -50 L0 -108 L3.5 -50 Z" transform="rotate(50)"/>
-      <path d="M-3.5 -50 L0 -92 L3.5 -50 Z" transform="rotate(58)"/>
-      <path d="M-3.5 -50 L0 -100 L3.5 -50 Z" transform="rotate(66)"/>
-      <path d="M-3.5 -50 L0 -84 L3.5 -50 Z" transform="rotate(74)"/>
-      <path d="M-3.5 -50 L0 -92 L3.5 -50 Z" transform="rotate(82)"/>
-      <path d="M-3.5 -50 L0 -76 L3.5 -50 Z" transform="rotate(90)"/>
-      <path d="M-3.5 -50 L0 -84 L3.5 -50 Z" transform="rotate(98)"/>
-      <path d="M-3.5 -50 L0 -60 L3.5 -50 Z" transform="rotate(105)"/>
-    </g>
-
-    <!-- светлая вуаль на плечах -->
-    <path d="M 826 70 C 800 96 780 140 772 190 C 766 232 768 280 776 320 L 818 320 C 806 270 806 210 824 150 C 832 120 840 96 848 78 Z" fill="url(#veil)" opacity="0.9"/>
-    <path d="M 934 70 C 960 96 980 140 988 190 C 994 232 992 280 984 320 L 942 320 C 954 270 954 210 936 150 C 928 120 920 96 912 78 Z" fill="url(#veil)" opacity="0.9"/>
-
-    <!-- задняя масса волос -->
-    <path d="M 880 58 C 832 60 800 92 792 146 C 786 196 794 250 808 300 L 818 320 L 944 320 L 954 300 C 968 250 976 196 970 146 C 962 92 928 60 880 58 Z" fill="url(#hair2)"/>
-
-    <!-- плечи и одеяние -->
-    <path d="M 694 320 C 700 286 724 256 766 238 C 800 224 826 218 840 214 L 920 214 C 934 218 960 224 994 238 C 1036 256 1060 286 1066 320 Z" fill="url(#cloth)" stroke="#b7b9bd" stroke-width="0.8"/>
-    <g fill="none" stroke-linecap="round">
-      <path d="M 806 234 C 842 252 870 268 880 268 C 890 268 918 252 954 234" stroke="#aeb1b6" stroke-width="1.5" opacity="0.75"/>
-      <path d="M 760 252 C 790 270 812 296 820 320" stroke="#a9acb1" stroke-width="1.5" opacity="0.75"/>
-      <path d="M 1000 252 C 970 270 948 296 940 320" stroke="#a9acb1" stroke-width="1.5" opacity="0.75"/>
-      <path d="M 856 272 C 850 292 846 306 846 320" stroke="#9fa3a8" stroke-width="1.3" opacity="0.6"/>
-      <path d="M 904 272 C 910 292 914 306 914 320" stroke="#9fa3a8" stroke-width="1.3" opacity="0.6"/>
-      <path d="M 836 242 C 866 258 894 258 924 242" stroke="#ffffff" stroke-width="1.1" opacity="0.65"/>
-      <path d="M 786 262 C 810 280 824 300 830 318" stroke="#ffffff" stroke-width="1.1" opacity="0.6"/>
-      <path d="M 974 262 C 950 280 936 300 930 318" stroke="#ffffff" stroke-width="1.1" opacity="0.6"/>
-    </g>
-
-    <!-- шея -->
-    <path d="M 848 174 C 850 192 848 206 840 218 L 920 218 C 912 206 910 190 912 174 Z" fill="#c2c5c9"/>
-    <path d="M 852 180 C 852 194 850 206 846 216 L 858 216 C 858 200 858 190 858 180 Z" fill="#9a9ea3" opacity="0.55"/>
-
-    <!-- лицо -->
-    <ellipse cx="880" cy="126" rx="47" ry="63" fill="url(#marble)"/>
-    <ellipse cx="861" cy="136" rx="21" ry="33" fill="url(#cheek)"/>
-    <path d="M 913 110 C 921 132 918 160 901 177 C 894 183 886 188 880 189 C 901 187 921 169 926 141 C 928 123 924 110 917 100 Z" fill="#8c9095" opacity="0.38"/>
-
-    <!-- нос и губы -->
-    <path d="M 875 122 C 881 138 884 146 881 152 C 877 156 871 156 867 153" fill="none" stroke="#8b8f95" stroke-width="1.7" stroke-linecap="round"/>
-    <path d="M 868 153 C 872 155 876 155 880 154" fill="none" stroke="#6f7379" stroke-width="1.1" stroke-linecap="round"/>
-    <path d="M 862 164 C 868 161 873 161 878 163 C 883 161 888 161 894 164 C 888 167 868 167 862 164 Z" fill="#7f8389"/>
-    <path d="M 865 167 C 872 173 884 173 891 167 C 883 170 873 170 865 167 Z" fill="#b0b3b8"/>
-    <path d="M 870 179 C 875 181 881 181 886 179" fill="none" stroke="#a4a8ad" stroke-width="1.1" stroke-linecap="round" opacity="0.6"/>
-
-    <!-- волосы, закрывающие глаза -->
-    <path d="M 833 82 C 848 63 912 63 927 82 C 931 102 933 124 931 144 C 914 152 846 152 829 144 C 827 124 829 102 833 82 Z" fill="url(#hair)"/>
-    <g fill="none" stroke="#5b5f66" stroke-width="1" stroke-linecap="round" opacity="0.85">
-      <path d="M 846 72 C 842 96 842 124 846 146"/>
-      <path d="M 862 68 C 859 94 860 122 862 150"/>
-      <path d="M 880 66 C 880 94 880 124 880 150"/>
-      <path d="M 898 68 C 901 94 900 122 898 150"/>
-      <path d="M 914 72 C 918 96 918 124 914 146"/>
-    </g>
-    <g fill="none" stroke="#0f1114" stroke-width="1" stroke-linecap="round" opacity="0.8">
-      <path d="M 836 108 C 838 126 840 138 846 148"/>
-      <path d="M 924 108 C 922 126 920 138 914 148"/>
-    </g>
-
-    <!-- боковые пряди на плечах -->
-    <path d="M 832 130 C 824 170 814 220 812 268 C 810 290 812 306 816 320 L 838 320 C 832 290 832 250 840 208 C 846 180 850 156 852 140 Z" fill="url(#hair)"/>
-    <path d="M 928 130 C 936 170 946 220 948 268 C 950 290 948 306 944 320 L 922 320 C 928 290 928 250 920 208 C 914 180 910 156 908 140 Z" fill="url(#hair)"/>
-
-    <!-- передние короткие шипы венца и терновая лента -->
-    <g transform="translate(880 126)" fill="url(#spikeB)" stroke="#6f7379" stroke-width="0.6" stroke-linejoin="round" opacity="0.95">
-      <path d="M-3.2 -50 L0 -74 L3.2 -50 Z" transform="rotate(-66)"/>
-      <path d="M-3.2 -50 L0 -82 L3.2 -50 Z" transform="rotate(-48)"/>
-      <path d="M-3.2 -50 L0 -78 L3.2 -50 Z" transform="rotate(-30)"/>
-      <path d="M-3.2 -50 L0 -86 L3.2 -50 Z" transform="rotate(-12)"/>
-      <path d="M-3.2 -50 L0 -80 L3.2 -50 Z" transform="rotate(6)"/>
-      <path d="M-3.2 -50 L0 -88 L3.2 -50 Z" transform="rotate(24)"/>
-      <path d="M-3.2 -50 L0 -78 L3.2 -50 Z" transform="rotate(42)"/>
-      <path d="M-3.2 -50 L0 -80 L3.2 -50 Z" transform="rotate(60)"/>
-    </g>
-    <path d="M 834 92 L 840 76 L 847 90 L 854 72 L 861 88 L 868 70 L 875 86 L 882 69 L 889 86 L 896 70 L 903 88 L 910 72 L 917 90 L 924 76 L 930 92" fill="none" stroke="#474b51" stroke-width="2.6" stroke-linejoin="miter"/>
-  </g>
-
-  <!-- надпись слева -->
-  <text x="72" y="152" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="11" font-weight="600" letter-spacing="3.2" fill="#9a9da1">GITHUB · ПРОФИЛЬ</text>
-  <text x="70" y="214" font-family="Georgia, 'Times New Roman', serif" font-size="62" fill="#1e2024">Depechehu</text>
-  <line x1="72" y1="232" x2="420" y2="232" stroke="#cfd1d4" stroke-width="1"/>
-  <text x="72" y="256" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="14.5" fill="#6d7178">офлайн-инструменты · без сервера · без слежки</text>
-
-  <!-- падающие лепестки -->
-  <g transform="translate(462 96)"><g class="petal p2"><use href="#lostPetal" xlink:href="#lostPetal" transform="rotate(-35) scale(0.7)"/></g></g>
-  <g transform="translate(566 40)"><g class="petal p3"><use href="#lostPetal" xlink:href="#lostPetal" transform="rotate(50) scale(0.9)"/></g></g>
-  <g transform="translate(636 130)"><g class="petal p4"><use href="#lostPetal" xlink:href="#lostPetal" transform="rotate(-15) scale(0.68)"/></g></g>
-  <g transform="translate(700 56)"><g class="petal p5"><use href="#lostPetal" xlink:href="#lostPetal" transform="rotate(28) scale(0.75)"/></g></g>
-  <g transform="translate(780 100)"><g class="petal p6"><use href="#lostPetal" xlink:href="#lostPetal" transform="rotate(42) scale(0.66)"/></g></g>
-  <g transform="translate(1000 70)"><g class="petal p7"><use href="#lostPetal" xlink:href="#lostPetal" transform="rotate(-30) scale(0.72)"/></g></g>
-  <g transform="translate(438 290)"><g class="petal p3"><use href="#lostPetal" xlink:href="#lostPetal" transform="rotate(-40) scale(0.8)"/></g></g>
-  <g transform="translate(540 268)"><g class="petal p5"><use href="#lostPetal" xlink:href="#lostPetal" transform="rotate(18) scale(0.66)"/></g></g>
-  <g transform="translate(470 200)"><g class="petal p2"><use href="#lostPetal" xlink:href="#lostPetal" transform="rotate(-10) scale(0.58)"/></g></g>
-  <g transform="translate(1010 268)"><g class="petal p4"><use href="#lostPetal" xlink:href="#lostPetal" transform="rotate(25) scale(0.62)"/></g></g>
-  <g transform="translate(172 294)"><g class="petal p6"><use href="#lostPetal" xlink:href="#lostPetal" transform="rotate(30) scale(0.6)"/></g></g>
-  <g transform="translate(1010 282)"><g class="petal p1"><use href="#lostPetal" xlink:href="#lostPetal" transform="rotate(12) scale(0.58)"/></g></g>
 </svg>
